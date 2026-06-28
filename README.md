@@ -181,7 +181,8 @@ curl -X POST "http://localhost:8000/api/predict" \
 
 ## 👨‍💻 Developed By
 
-CSE Final Year Project — 2024-25  
+👨‍💻 Developed By
+Built with ❤️ by Aditya Tyagi
 Technologies: React · FastAPI · PyTorch · PlantVillage
 
 ---
